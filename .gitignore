@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Virtual envs
+venv/
+.venv/
+env/
+
+# Model weights (large binaries — train locally, share via release if needed)
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+model_weight/
+checkpoints/
+runs/
+wandb/
+tensorboard_logs/
+TENSORBOARD_LOG/
+
+# Datasets (too large for git)
+data/
+datasets/
+*.zip
+*.tar
+*.tar.gz
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.idea/
+.vscode/
+*.swp
+
+# Reports — kept locally, not pushed
+*.pdf
+*.docx
